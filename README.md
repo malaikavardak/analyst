@@ -1,4 +1,4 @@
-# 📊 Bolt Ride-Hailing Analytics: Portfolio Project
+# 📊  Ride-Hailing Analytics: Portfolio Project
 
 This portfolio project simulates real-world data analytics challenges faced by Bolt’s Ride-Hailing Central Operations team. It demonstrates my ability to work with data, define KPIs, automate reporting, and deliver strategic insights.
 
